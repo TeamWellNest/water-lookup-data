@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+CO0101170,Westminster City of,CO,202078,https://www.westminsterco.gov/waterquality,ok,,2026-12-09
+TX0570048,City of Grand Prairie,TX,201843,https://www.gptx.org/Departments/Public-Health-and-Environmental-Quality/Environmental-Quality/Water-Quality-Reports,could_not_read,,2026-12-09
+TX1880001,Amarillo Municipal Water System,TX,201291,https://www.amarillo.gov/water-utilities/laboratory-administration/environmental-laboratory/,could_not_read,,2026-12-09
+CA3010053,City of Huntington Beach,CA,201000,https://www.huntingtonbeachca.gov/departments/public_works/water_and_sewer/drinking_water_quality.php,ok,,2026-12-09
+FL1370655,"Tallahassee, City of",FL,200480,https://www.talgov.com/you/water-quality-report,ok,,2026-12-09
+CA5610007,Oxnard Water Dept,CA,200232,https://www.oxnard.gov/public-works/water/water-quality-reports,could_not_read,,2026-12-09
+PA5020043,West View Water Authority,PA,200000,https://westviewwater.org/confidence-report/,ok,West View Water Authority serves many towns north of Pittsburgh.,2026-12-09
+WA5301300,Alderwood Water District,WA,200000,https://awwd.com/card/water-quality/,ok,Alderwood Water and Wastewater District serves parts of Snohomish County.,2026-12-09
+OR4100731,Salem Public Works,OR,199820,https://www.cityofsalem.net/government/shaping-salem-s-future/reports-studies/annual-water-quality-report,could_not_read,,2026-12-09
+KY0590220,Northern Kentucky Water District,KY,199460,https://www.nkywater.org/Archive.aspx?AMID=38,could_not_read,,2026-12-09
+SD4600294,Sioux Falls,SD,198524,https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report,could_not_read,,2026-12-09
+CA0710003,Contra Costa Water District,CA,198000,https://www.ccwater.com/1002/Water-Quality-Reports,ok,Contra Costa Water District sells treated water to some cities that publish their own reports.,2026-12-09
+FL2010946,Gru - Murphree WTP,FL,195954,https://www.gru.com/Our-Community/Content/Water-Quality,ok,Gainesville Regional Utilities serves Gainesville and nearby areas.,2026-12-09
+CA3410001,Sacramento Suburban Water District,CA,194444,https://www.sswd.org/departments/water-quality/consumer-confidence-reports,could_not_read,,2026-12-09
+LA1017031,Shreveport Water System,LA,193488,,none_found,,2026-12-09
+FL6531014,"Lakeland, City of",FL,193297,https://www.lakelandgov.net/water/water/water-quality,could_not_read,,2026-12-09
+MI0003520,Kalamazoo,MI,192992,https://www.kalamazoocity.org/waterquality,could_not_read,,2026-12-09
+NY3304334,Syracuse City,NY,192000,https://www.syr.gov/Departments/Water/Water-Data-and-Reports,could_not_read,,2026-12-09
+IN5245015,Indiana American Water - Northwest,IN,191468,https://www.amwater.com/inaw/water-quality/water-quality-reports/,could_not_read,Indiana American Water posts a separate report for each service area.,2026-12-09
+CA3910012,City of Stockton,CA,191302,"https://www.stocktonca.gov/services/water,_sewer___stormwater/water_quality.php",ok,The City of Stockton and Cal Water each serve parts of Stockton.,2026-12-09
+CA3710025,Sweetwater Authority,CA,191282,https://www.sweetwater.org/274/Water-Quality,ok,,2026-12-09
+MS0250008,City of Jackson,MS,189673,,none_found,,2026-12-09
+CA1910043,"Glendale-City, Water Dept.",CA,188784,https://www.glendaleca.gov/WaterQualityReports,could_not_read,,2026-12-09
+FL4061083,"Pembroke Pines, City of",FL,187459,https://www.ppines.com/1192/Water-Quality-Reports,ok,,2026-12-09
+CA2110002,Marin Municipal Water District,CA,186895,https://marinwater.org/yourwater/water-quality/annual-water-quality-report/,ok,,2026-12-09
+CA3610034,Ontario Municipal Utilities Company,CA,185010,,none_found,,2026-12-09
+CA3410029,Scwa - Laguna/Vineyard,CA,184896,https://waterresources.saccounty.gov/us/en/water-agency/consumer-confidence-report.html,ok,This page lists a report for each Sacramento County Water Agency system.,2026-12-09
+TX1080006,McAllen Public Utility,TX,183534,https://www.mcallenpublicutility.com/quality-and-education/water-quality.html,ok,,2026-12-09
+IL0894070,Aurora,IL,183000,https://www.aurora.il.us/City-Services/Water-and-Sewer/Water/Water-Production/Water-Quality-Reports,could_not_read,"This is Aurora, Illinois.",2026-12-09
+VA2770900,Western Virginia Water Authority,VA,182700,https://www.westernvawater.org/learn/water-quality-reports,could_not_read,,2026-12-09
+IN5282002,Evansville Water Utility,IN,182444,,none_found,,2026-12-09
+FL4060486,"Fort Lauderdale, City of",FL,182245,https://www.fortlauderdale.gov/wqr,could_not_read,Fort Lauderdale also supplies water to some nearby cities.,2026-12-09
+NC0465010,Cfpua-Wilmington,NC,181242,https://www.cfpua.org/Archive.aspx?AMID=54,ok,Cape Fear Public Utility Authority serves Wilmington and New Hanover County.,2026-12-09
+FL4131618,North Miami Beach,FL,180000,https://www.citynmb.com/905/Water-Quality-Reports,ok,,2026-12-09
+CO0135291,Ft Collins City of,CO,179901,https://www.fortcollins.gov/Services/Utilities/Other-Utilities-Pages/Water/Water-Quality,could_not_read,,2026-12-09
+TX0310001,Brownsville Public Utilities Board,TX,176362,,none_found,,2026-12-09
+CA3910001,California Water Service - Stockton,CA,176266,https://www.calwater.com/water-quality-reports/?dist=stk,could_not_read,"Cal Water serves part of Stockton, separate from the City of Stockton.",2026-12-09
+GA1510001,Henry County Water Authority,GA,176038,https://www.hcwa.com/about_us/water_quality_reports.php,ok,,2026-12-09
+OR4100287,Eugene Water & Electric Board,OR,176000,https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality,ok,Eugene Water and Electric Board serves Eugene.,2026-12-09
+CA4910009,"Santa Rosa, City of",CA,175396,,none_found,,2026-12-09
+CA3010062,City of Garden Grove,CA,174226,https://ggcity.org/pw/water-quality,ok,,2026-12-09
+FL5360325,"Cape Coral, City of",FL,172693,https://www.capecoral.gov/departments/utilities/water_quality_report.php,ok,,2026-12-09
+CA3710014,"Oceanside, City of",CA,171483,,none_found,,2026-12-09
+FL5114069,Collier County Regional WTP,FL,171370,https://www.collier.gov/Resident-Resources/Water-Services/Drinking-Water/Water-Quality-Report,could_not_read,,2026-12-09
+TX1080029,North Alamo WSC,TX,171195,https://www.nawsc.com/,ok,North Alamo Water Supply Corporation serves communities in Hidalgo County.,2026-12-09
+FL5084100,Charlotte County Utilities,FL,171067,https://www.charlottecountyfl.gov/departments/utilities/about-utilities/outreach/water-reports.stml,ok,This page lists reports for more than one Charlotte County water system.,2026-12-09
+CA3010073,Moulton Niguel Water District,CA,170236,https://www.mnwd.com/ccr/,could_not_read,,2026-12-09
+CA3310012,Elsinore Valley MWD,CA,169455,https://evmwd.com/CCR,could_not_read,,2026-12-09
+LA1055017,Lafayette Utilities Water System,LA,169389,https://lus.org/water/water-quality/,ok,,2026-12-09
+GA0510003,Savannah-Main,GA,168958,https://www.savannahga.gov/362/Water-Quality-Reports,ok,,2026-12-09

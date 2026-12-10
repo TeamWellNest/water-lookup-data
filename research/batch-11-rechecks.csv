@@ -1,0 +1,13 @@
+csduid,name,province,population,supplier,report_url,report_status,lead_test,lead_url,note,checked,lead_note
+2466102,Kirkland,QC,19413,Ville de Kirkland,https://www.ville.kirkland.qc.ca/services-aux-citoyens/travaux-entretien-infrastructures/qualite-de-l-eau-potable,ok,unknown,,,2026-12-09,
+4708004,Swift Current,SK,16750,City of Swift Current,https://www.swiftcurrent.ca/divisions/engineering-infrastructure/water-wastewater/water-treatment,ok,unknown,,The city water treatment plant also serves some residents in the RM of Swift Current.,2026-12-09,
+4808012,Sylvan Lake,AB,15995,Town of Sylvan Lake,https://www.sylvanlake.ca/public-services/water-wastewater-stormwater/water-and-sewer,ok,unknown,,Town water comes from a well system and is chlorinated.,2026-12-09,
+5923008,Port Alberni,BC,18259,City of Port Alberni,https://www.portalberni.ca/water-quality,ok,unknown,,The city takes water from China Creek and Bainbridge Lake.,2026-12-09,
+3544002,Gravenhurst,ON,13157,District Municipality of Muskoka,https://www.muskoka.on.ca/water-sewer/water-wastewater-facilities,ok,unknown,,The District Municipality of Muskoka runs the public water systems.,2026-12-09,
+2423072,Saint-Augustin-de-Desmaures,QC,19907,Ville de Saint-Augustin-de-Desmaures,https://vsad.ca/mes-services/environnement-et-permis/eau-potable,ok,unknown,,,2026-12-09,
+2423057,L'Ancienne-Lorette,QC,16970,Ville de L'Ancienne-Lorette,https://lancienne-lorette.org/services/environnement-et-voirie/eau-potable,ok,unknown,,,2026-12-09,
+2475028,Sainte-Sophie,QC,18080,Municipalité de Sainte-Sophie,https://www.stesophie.ca/services/amenagement-et-urbanisme/environnement,ok,unknown,,,2026-12-09,
+2461035,Saint-Charles-Borromée,QC,15285,Ville de Saint-Charles-Borromée,https://www.vivrescb.com/environnement/eau-potable,ok,unknown,,,2026-12-09,
+2455048,Marieville,QC,11332,Ville de Marieville,https://www.ville.marieville.qc.ca/fr/services-aux-citoyens/eau/traitement-de-l-eau-potable,ok,unknown,,,2026-12-09,
+2467045,Mercier,QC,14626,Régie intermunicipale d'aqueduc de la Vallée de la Châteauguay (RIAVC),https://www.ville.mercier.qc.ca/securite-publique/qualite-de-leau-potable/,ok,unknown,,The RIAVC supplies drinking water to Mercier.,2026-12-09,
+2457035,Mont-Saint-Hilaire,QC,18859,Ville de Mont-Saint-Hilaire,https://rievr.ca/documents/qualite-de-leau/,ok,unknown,,Water is drawn from the Richelieu River and treated by the Régie intermunicipale de l'eau de la Vallée du Richelieu.,2026-12-09,

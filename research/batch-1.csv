@@ -1,0 +1,54 @@
+csduid,name,province,population,supplier,report_url,report_status,lead_test,lead_url,note,checked
+1001519,St. John's,NL,110525,City of St. John's,https://www.gov.nl.ca/mca/dwqi/,ok,unknown,,City page says detailed results are published by the province; the link is the provincial index.,2026-12-09
+1001485,Conception Bay South,NL,27168,Town of Conception Bay South,https://www.gov.nl.ca/mca/dwqi/,ok,unknown,,No town report found. The province publishes drinking water quality results by community.,2026-12-09
+1001517,Paradise,NL,22957,Town of Paradise,https://www.gov.nl.ca/mca/dwqi/,ok,unknown,,No town report found. The province publishes drinking water quality results by community.,2026-12-09
+1001542,Mount Pearl,NL,22477,City of Mount Pearl,https://www.gov.nl.ca/mca/dwqi/,ok,unknown,,No city report found. The province publishes drinking water quality results by community.,2026-12-09
+1005018,Corner Brook,NL,19333,City of Corner Brook,https://www.gov.nl.ca/mca/dwqi/,ok,unknown,,No city report found. The province publishes drinking water quality results by community.,2026-12-09
+1102075,Charlottetown,PE,38809,City of Charlottetown Water and Sewer Utility,https://www.charlottetown.ca/resident_services/water_services/water_reports,ok,unknown,,The utility must report to residents each year under provincial law.,2026-12-09
+1103025,Summerside,PE,16001,City of Summerside,https://summerside.hosted.civiclive.com/residents/safe_drinking_water/water_systems_report,could_not_read,unknown,,Summerside water comes from city wells. Page blocks automated fetch.,2026-12-09
+1209034,Halifax,NS,439819,Halifax Water,https://halifaxwater.ca/publications-reports,ok,yes,https://www.halifaxwater.ca/get-lead-out-faq,Free lead sampling kit for customers with a lead service line. Stewardship Report is on the page.,2026-12-09
+1217030,Cape Breton,NS,93694,CBRM Water Utility,,none_found,yes,https://cbrm.ns.ca/2026-drinking-water-sampling-program/,Free 2026 lead and copper sampling for 150 homes. No annual quality report page found.,2026-12-09
+1206001,Lunenburg,NS,25545,Municipality of the District of Lunenburg,,none_found,unknown,,Municipal site has no drinking water report page. Not confirmed who supplies water.,2026-12-09
+1208008,East Hants,NS,22892,East Hants Water Utility,,none_found,yes,https://www.easthants.ca/water-utility-information/,Free lead and copper sampling for utility customers. No water quality report page found.,2026-12-09
+1207001,"Kings, Subd. A",NS,22355,Municipality of the County of Kings,,none_found,unknown,,No drinking water report found on the county site. Not confirmed who supplies water.,2026-12-09
+1307022,Moncton,NB,79470,City of Moncton,https://www.moncton.ca/en/water/water-quality-services,ok,unknown,,"Moncton supplies Moncton, Dieppe and Riverview. Annual Water Quality Report linked.",2026-12-09
+1301006,Saint John,NB,69895,Saint John Water,https://saintjohn.ca/en/water-and-sewer/annual-reports,ok,unknown,,Loch Lomond plant has its own separate annual report.,2026-12-09
+1310032,Fredericton,NB,63116,City of Fredericton,https://www.fredericton.ca/resident-services/water-sewer/water-utility,ok,unknown,,Page links Water Quality Analytical Results and the Water and Sewer Utility Report Card.,2026-12-09
+1307045,Dieppe,NB,28114,City of Moncton (supplies Dieppe),https://www.moncton.ca/en/water/water-quality-services,ok,unknown,,Moncton delivers water to Dieppe; read the Moncton report.,2026-12-09
+1309050,Miramichi,NB,17692,City of Miramichi,,none_found,unknown,,City site has water billing pages only; no quality report found.,2026-12-09
+1315011,Bathurst,NB,12157,City of Bathurst,,none_found,unknown,,City water page has no report; only a page on geosmin taste and smell.,2026-12-09
+1315008,Bathurst,NB,4761,City of Bathurst,,none_found,unknown,,Same Bathurst city water page; no quality report found.,2026-12-09
+2466023,Montréal,QC,1762949,Ville de Montréal,https://montreal.ca/articles/qualite-et-usage-de-leau-potable-rapports-et-bilans-27872,ok,unknown,,"Annual reports for each plant and network, posted by end of March.",2026-12-09
+2423027,Québec,QC,549459,Ville de Québec,https://www.ville.quebec.qc.ca/apropos/planification-orientations/environnement/eau/gestion_eau/qualite.aspx,ok,unknown,,Page holds the annual drinking water report.,2026-12-09
+2465005,Laval,QC,438366,Ville de Laval,,none_found,unknown,,laval.ca blocks automated fetch; report page not confirmed.,2026-12-09
+2481017,Gatineau,QC,291041,Ville de Gatineau,https://www.gatineau.ca/portail/default.aspx?p=guichet_municipal%2Feau_potable%2Fqualite_eau_potable,ok,unknown,,Annual reports by treatment plant; separate lead and copper reports by sector.,2026-12-09
+2458227,Longueuil,QC,254483,Ville de Longueuil,https://longueuil.quebec/fr/services/eau/eau-potable,ok,unknown,,Annual reports by treatment plant.,2026-12-09
+2443027,Sherbrooke,QC,172950,Ville de Sherbrooke,https://www.sherbrooke.ca/fr/vie-municipale/publications/bilans-et-rapports,ok,unknown,,Drinking water annual reports are in the Eau potable section of this page.,2026-12-09
+2425213,Lévis,QC,149683,Ville de Lévis,https://levis.ca/fr/services/eau-et-egouts/qualite-de-leau,ok,yes,https://levis.ca/fr/services/eau-et-egouts/qualite-de-leau,Reports by sector. Free lead test only for chosen homes that may have a lead service line.,2026-12-09
+2494068,Saguenay,QC,144723,Ville de Saguenay,https://ville.saguenay.ca/la-ville-et-vie-democratique/publications/rapports-annuels,ok,unknown,,Annual drinking water reports listed under Eau potable.,2026-12-09
+2437067,Trois-Rivières,QC,139163,Ville de Trois-Rivières,https://www.v3r.net/services-a-la-population/eau/eau-potable/traitement-de-l-eau-potable,ok,unknown,,Annual reports by sector.,2026-12-09
+2464008,Terrebonne,QC,119944,Ville de Terrebonne,https://terrebonne.ca/services-citoyens/eau,could_not_read,unknown,,Page blocks automated fetch; search showed a drinking water report section.,2026-12-09
+2456083,Saint-Jean-sur-Richelieu,QC,97873,Ville de Saint-Jean-sur-Richelieu,https://sjsr.ca/environnement/eaux/eau-potable/qualite-de-leau-potable/,ok,unknown,,Annual reports for the east and west plants.,2026-12-09
+2458007,Brossard,QC,91525,Ville de Brossard,https://brossard.ca/sujets/compteurs-deau/,could_not_read,unknown,,Page blocks automated fetch; search showed the annual report is posted there.,2026-12-09
+2460013,Repentigny,QC,86100,Ville de Repentigny,,none_found,unknown,,City water pages cover boil notices and flushing; no annual report page found.,2026-12-09
+2475017,Saint-Jérôme,QC,80213,Ville de Saint-Jérôme,http://www.vsj.ca/eau/,ok,unknown,,Annual report page plus lead program results.,2026-12-09
+2449058,Drummondville,QC,79258,Ville de Drummondville,https://www.drummondville.ca/citoyens/eau-potable-et-eaux-usees/bilans-qualite-eau-potable/,ok,unknown,,Annual reports posted by March 31.,2026-12-09
+2447017,Granby,QC,69025,Ville de Granby,https://www.granby.ca/fr/services/eau-potable/qualite-de-leau-potable,ok,unknown,,Annual reports 2020 to 2025 listed.,2026-12-09
+2474005,Mirabel,QC,61108,Ville de Mirabel,https://mirabel.ca/eau,ok,unknown,,Annual drinking water reports on the Eau page.,2026-12-09
+2473015,Blainville,QC,59819,Ville de Blainville,http://blainville.ca/services/environnement-et-voirie/eau,ok,unknown,,Water is treated at the Sainte-Thérèse plant.,2026-12-09
+2454048,Saint-Hyacinthe,QC,57239,Ville de Saint-Hyacinthe,,none_found,unknown,,City water pages have no annual report; only a lead and copper action plan.,2026-12-09
+2464015,Mascouche,QC,51183,Ville de Mascouche,https://mascouche.ca/services/securite-et-sante-publique/eau-potable-et-eaux-usees,ok,unknown,,Annual reports 2022 to 2025 listed.,2026-12-09
+2467050,Châteauguay,QC,50815,Ville de Châteauguay,https://ville.chateauguay.qc.ca/reseau-eau-pluviale-egouts/eau-potable-qualite/,ok,unknown,,Water is delivered through the Régie intermunicipale d'aqueduc de la Vallée de Châteauguay.,2026-12-09
+2436033,Shawinigan,QC,49620,Ville de Shawinigan,https://www.shawinigan.ca/services-aux-citoyens/eau/traitement-de-leau/qualite-de-leau/,ok,unknown,,"Annual reports by plant, 2014 to 2025.",2026-12-09
+2410043,Rimouski,QC,48935,Ville de Rimouski,https://rimouski.ca/services/citoyens/environnement,ok,unknown,,Drinking water reports are in the Eau potable section of this page.,2026-12-09
+2466142,Dollard-Des Ormeaux,QC,48403,Ville de Dollard-Des Ormeaux,https://ville.ddo.qc.ca/en/live/roads-and-infrastructures/infrastructures/water-mains/,could_not_read,unknown,,Water comes from the Pierrefonds and Pointe-Claire plants. Page blocks automated fetch.,2026-12-09
+2439062,Victoriaville,QC,47760,Ville de Victoriaville,https://victoriaville.ca/eau-aqueduc-et-egouts/analyses-documents-information-eau-potable,ok,unknown,,Annual reports for three supply networks.,2026-12-09
+2472005,Saint-Eustache,QC,45276,Ville de Saint-Eustache,https://www.saint-eustache.ca/services-aux-citoyens/eaux-et-arrosage/qualite-de-leau,ok,unknown,,Water source is the Rivière des Mille Îles.,2026-12-09
+2471083,Vaudreuil-Dorion,QC,43268,Ville de Vaudreuil-Dorion,https://www.ville.vaudreuil-dorion.qc.ca/fr/services-aux-citoyens/routes-egouts-et-aqueduc/alimentation-en-eau-et-reseau-d-egouts,ok,unknown,,Annual reports listed by network.,2026-12-09
+2470052,Salaberry-de-Valleyfield,QC,42787,Ville de Salaberry-de-Valleyfield,https://www.ville.valleyfield.qc.ca/usine-de-filtration,ok,unknown,,Filtration plant page with downloadable water reports.,2026-12-09
+2486042,Rouyn-Noranda,QC,42313,Ville de Rouyn-Noranda,https://ville.rouyn-noranda.qc.ca/citoyens/environnement/arrosage-puits-et-gestion-de-leau,ok,unknown,,"Annual reports by network, including Cadillac.",2026-12-09
+2458033,Boucherville,QC,41743,Ville de Boucherville,https://www.boucherville.ca/infos-pratiques/eau-potable/,could_not_read,unknown,,Page blocks automated fetch; search showed the annual report is posted there.,2026-12-09
+2453052,Sorel-Tracy,QC,35165,Ville de Sorel-Tracy,https://www.ville.sorel-tracy.qc.ca/services/environnement/traitement-de-leau,ok,unknown,,"Two networks: Sorel plant and the Tracy, Saint-Joseph, Saint-Roch régie.",2026-12-09
+2466058,Côte-Saint-Luc,QC,34504,Ville de Côte-Saint-Luc,https://cotesaintluc.org/en/water-network/quality-report/,ok,unknown,,Yearly quality report for the city network.,2026-12-09
+2466097,Pointe-Claire,QC,33488,Ville de Pointe-Claire,https://www.pointe-claire.ca/en/environment/drinking-water/montreal-water-department,ok,unknown,,City has its own water plant; page links the Montréal water quality report.,2026-12-09
+2429073,Saint-Georges,QC,32935,Ville de Saint-Georges,https://www.saint-georges.ca/services/environnement/eau-potable,ok,unknown,,Page has a Bilan de la qualité de l'eau potable section.,2026-12-09

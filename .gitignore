@@ -1,0 +1,17 @@
+# Downloads and work files: rebuilt by the pipeline, never published
+raw/
+pipeline/out/*
+!pipeline/out/summary.json
+# US system list: 5.9 MB, rebuilt by us/pipeline/02_systems.py from raw/ (the page never loads it)
+us/data/systems.csv
+.DS_Store
+*.pyc
+__pycache__/
+# Build briefs for our own agents: internal, not data
+research/BRIEF.md
+research/*-BRIEF.md
+us/research/BRIEF.md
+us/research/*-BRIEF.md
+research/batch-*-input.csv
+# Working notes from the research round: internal
+research/*DATA-SOURCES*.md

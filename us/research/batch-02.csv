@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+HI0000331,HNL-Windward-Pearl Harbor,HI,631389,https://www.boardofwatersupply.com/water-quality/water-quality-report,ok,Honolulu Board of Water Supply serves most of Oahu.,2026-12-09
+WI2410100,Milwaukee Waterworks,WI,626000,https://city.milwaukee.gov/waterquality,could_not_read,,2026-12-09
+NJ2004002,NJ American Water - Raritan,NJ,615430,https://www.amwater.com/njaw/water-quality/water-quality-reports/,could_not_read,This page lists a report for each New Jersey American Water system.,2026-12-09
+NE3105507,Metropolitan Utilities District,NE,600000,https://www.mudomaha.com/your-water/water-quality/,ok,Metropolitan Utilities District serves Omaha and nearby communities.,2026-12-09
+FL4504393,Palm Beach County Water Utilities,FL,597649,https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx,ok,,2026-12-09
+AL0000738,"Birmingham, the WW Board of the City of",AL,585000,https://www.bwwb.org/water,could_not_read,,2026-12-09
+LA1033005,Baton Rouge Water Company,LA,579714,https://www.brwater.com/water-quality/,ok,Baton Rouge Water Company serves much of East Baton Rouge Parish.,2026-12-09
+NM3510701,Albuquerque Water System,NM,560326,https://www.abcwua.org/your-drinking-water-download-report-english-spanish/,ok,The report is offered in English and Spanish.,2026-12-09
+CA1010007,City of Fresno,CA,545716,https://www.fresno.gov/publicutilities/water-quality/,could_not_read,,2026-12-09
+FL3480962,Orlando Utilities Commission,FL,536466,https://www.ouc.com/wqr2023,could_not_read,,2026-12-09
+CA3410020,City of Sacramento Main,CA,520407,https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report,ok,,2026-12-09
+PA5020038,Pittsburgh Water & Sewer Auth,PA,520000,https://www.pgh2o.com/your-water/water-quality-treatment,ok,Pittsburgh Water was formerly the Pittsburgh Water and Sewer Authority.,2026-12-09
+MO1010415,Kansas City PWS,MO,513800,https://www.kcwater.us/water-quality/,could_not_read,"KC Water serves Kansas City, Missouri.",2026-12-09
+FL6521405,Pinellas County Utilities,FL,506353,https://pinellas.gov/consumer-confidence-reports/,ok,"This page lists reports back several years, with Spanish versions.",2026-12-09
+NY2701047,McWa,NY,496753,https://www.mcwa.com/my-water/water-quality/,ok,Monroe County Water Authority serves the Rochester area.,2026-12-09
+CO0103005,Aurora City of,CO,487365,https://www.auroragov.org/residents/water/water_system/water_quality,ok,,2026-12-09
+KS2009110,Water District 1 of Johnson Co,KS,482000,https://waterone.org/339/Water-Quality-Reports,ok,"WaterOne is Water District No. 1 of Johnson County, Kansas.",2026-12-09
+FL6290787,Hcpud/South-Central,FL,473500,https://hcfl.gov/residents/property-owners-and-renters/water-and-sewer/water-quality-reports,ok,This page has a report for each Hillsborough County water system.,2026-12-09
+CA1910065,Long Beach Utilities Department,CA,466772,https://www.lbutilities.org/water-quality,could_not_read,,2026-12-09
+AZ0407095,Mesa City of,AZ,466000,https://www.mesaaz.gov/residents/water/water-quality,ok,,2026-12-09
+CO0121150,Colorado Springs Utilities,CO,464111,https://www.csu.org/water-service/water-quality,ok,,2026-12-09
+WA5386800,Tacoma Water Division City of,WA,448771,https://www.mytpu.org/about-tpu/services/water/water-quality/,ok,Tacoma Water is part of Tacoma Public Utilities.,2026-12-09
+CA3010092,Irvine Ranch Water District,CA,444800,https://www.irwd.com/learn/water-quality-report,ok,,2026-12-09
+NV0000190,Truckee Meadows Water Authority,NV,442000,https://tmwa.com/your-water/topics-facts/water-quality/,ok,Truckee Meadows Water Authority serves the Reno and Sparks area.,2026-12-09
+VA3810900,"Virginia Beach, City of",VA,437994,https://pu.virginiabeach.gov/water-quality,ok,,2026-12-09
+GA1210005,North Fulton County,GA,434517,https://fultoncountyga.gov/waterqualityreport,ok,,2026-12-09
+MN1270024,Minneapolis,MN,425300,https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/water-quality-reports/,ok,,2026-12-09
+CT0930011,Regional Water Authority,CT,418900,https://www.rwater.com/water-quality,ok,Regional Water Authority serves the New Haven area.,2026-12-09
+OK1020418,Tulsa,OK,413000,https://www.cityoftulsa.org/waterquality,ok,,2026-12-09
+VA3700500,"Newport News, City of",VA,407300,https://www.nnva.gov/2745/Water-Quality-Report,ok,Newport News Waterworks also serves nearby cities and counties.,2026-12-09
+TX2200001,City of Arlington,TX,405420,https://www.arlingtontx.gov/waterccr,could_not_read,,2026-12-09
+SC2310001,Greenville Water (2310001),SC,396265,https://www.greenvillewater.com/water-resources/water-quality,ok,,2026-12-09
+KS2017308,"Wichita, City of",KS,395699,https://www.wichita.gov/Archive.aspx?AMID=56,could_not_read,,2026-12-09
+CT0640011,Metropolitan District Commission,CT,390887,https://themdc.org/water-quality,could_not_read,,2026-12-09
+NC0234010,"Winston-Salem, City of",NC,388060,https://www.cityofws.org/1537/Water-Quality-Reports,ok,,2026-12-09
+VA4041845,Chesterfield Co Central Water System,VA,383115,https://www.chesterfield.gov/420/Drinking-Water-and-Water-Resources,ok,Chesterfield County Utilities posts its yearly water quality report here.,2026-12-09
+UTAH18026,Salt Lake City Water System,UT,381174,https://www.slc.gov/utilities/water-quality/,ok,,2026-12-09
+NV0000175,North Las Vegas Utilities,NV,376515,https://cityofnorthlasvegas.com/residents/water/water-quality/water-resources,could_not_read,,2026-12-09
+WA5391200,Vancouver City of,WA,373047,https://www.cityofvancouver.us/government/department/public-works/water-quality-reports/,ok,,2026-12-09
+AR0000465,Central Arkansas Water,AR,368455,https://carkw.com/about/departments/waterquality/,ok,,2026-12-09
+MN1620026,Saint Paul Regional Water Services,MN,365136,https://www.stpaul.gov/departments/saint-paul-regional-water-services/about-your-water/annual-water-quality-report,ok,The report also covers several nearby cities served by this utility.,2026-12-09
+OH4801411,Toledo City of,OH,360000,https://toledo.oh.gov/residents/water/quality,ok,,2026-12-09
+CT0150011,Aquarion-Eastern Fairfield County,CT,351756,https://www.aquarionwater.com/water-quality,ok,,2026-12-09
+NY3304336,Ocwa,NY,350000,https://www.ocwa.org/water-quality/,ok,Onondaga County Water Authority serves much of Onondaga County.,2026-12-09
+FL6521715,"St Petersburg, City of",FL,349979,https://www.stpete.org/residents/utilities/water_services/drinking_water.php,ok,,2026-12-09
+CA3010001,City of Anaheim,CA,348593,https://www.anaheim.net/2092/Water-Quality-Report,could_not_read,,2026-12-09
+FL6411132,Manatee County Utilities Dept,FL,347800,https://www.mymanatee.org/departments/utilities-department/water-division,ok,,2026-12-09
+CA0110001,Alameda County Water District,CA,344000,https://www.acwd.org/156/Annual-Water-Quality-Reports,ok,"Alameda County Water District serves Fremont, Newark and Union City.",2026-12-09
+WA5383100,Spokane City of,WA,343167,https://my.spokanecity.org/publicworks/water/quality/,could_not_read,,2026-12-09
+NV0000076,Henderson City of,NV,336534,https://www.cityofhenderson.com/government/departments/utility-services/water-quality,could_not_read,,2026-12-09

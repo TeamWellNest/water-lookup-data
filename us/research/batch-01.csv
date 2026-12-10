@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+NY7003493,New York City System,NY,8271000,https://www.nyc.gov/site/dep/about/drinking-water-supply-quality-report.page,ok,NYC DEP publishes one yearly report for the whole city.,2026-12-09
+CA1910067,"Los Angeles-City, Dept. of Water & Power",CA,3856043,https://www.ladwp.com/who-we-are/water-system/las-drinking-water-quality-report,ok,LADWP posts its yearly Drinking Water Quality Report here.,2026-12-09
+IL0316000,Chicago,IL,2746388,https://www.chicago.gov/city/en/depts/water/supp_info/water_quality_resultsandreports.html,ok,Chicago's Department of Water Management posts its yearly report here.,2026-12-09
+FL4130871,MDWASA - Main System,FL,2300000,https://www.miamidade.gov/global/water/water-quality-reports.page,could_not_read,Miami-Dade Water and Sewer serves most of the county.,2026-12-09
+TX1010013,City of Houston,TX,2202531,https://www.houstonpublicworks.org/drinking-water-quality-report,ok,Houston Public Works posts yearly reports for the city's water systems.,2026-12-09
+TX0150018,San Antonio Water System,TX,1999472,https://www.saws.org/your-water/water-quality/water-quality-report/,ok,San Antonio Water System posts its yearly report here.,2026-12-09
+MD0150005,Washington Suburban Sanitary Commission,MD,1900000,https://www.wsscwater.com/waterquality,ok,WSSC Water serves Prince George's and Montgomery counties.,2026-12-09
+AZ0407025,Phoenix City of,AZ,1695000,https://www.phoenix.gov/administration/departments/waterservices/water-quality/water-quality-reports.html,ok,This page lists reports for Phoenix and its smaller systems.,2026-12-09
+MD0300002,City of Baltimore,MD,1600000,https://www.baltimorecity.gov/publicworks/water-system-in-the-city/water-quality,ok,Baltimore DPW also serves Baltimore County customers.,2026-12-09
+PA1510001,Philadelphia Water Department,PA,1600000,https://water.phila.gov/drinking-water/,ok,The Philadelphia Water Department posts its yearly report here.,2026-12-09
+NV0000090,Las Vegas Valley Water District,NV,1539277,https://www.lvvwd.com/water-quality/reports/,ok,This page lists a report for each district service area.,2026-12-09
+CA0110005,East Bay MUD,CA,1442800,https://www.ebmud.com/water/about-your-water/water-quality,ok,East Bay MUD links its yearly report from this page.,2026-12-09
+CA3710020,"San Diego, City of",CA,1385379,https://www.sandiego.gov/public-utilities/water-quality/water-quality-reports,ok,The City of San Diego posts its yearly reports here.,2026-12-09
+TX0570004,Dallas Water Utility,TX,1356479,https://dallascityhall.com/departments/waterutilities/Pages/water_quality_reports.aspx,ok,Dallas Water Utilities posts yearly reports in English and Spanish.,2026-12-09
+OH1801212,Cleveland Public Water System,OH,1308955,https://www.clevelandwater.com/your-water/water-quality,ok,Cleveland Water also sells water to suburbs outside the city.,2026-12-09
+OH2504412,Columbus Public Water System,OH,1305946,https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/The-Division-of-Water/Water-Facts/Water-Health/Drinking-Water-Quality-and-Monitoring,ok,Columbus Water & Power links its yearly report from this page.,2026-12-09
+CO0116001,Denver Water Board,CO,1287000,https://www.denverwater.org/your-water/water-quality/water-quality-reports,ok,Denver Water also serves many suburbs around Denver.,2026-12-09
+NC0160010,Charlotte Water,NC,1163701,https://www.charlottenc.gov/water/Water-Quality,ok,Charlotte Water links its yearly report from this page.,2026-12-09
+VA6059501,Fairfax County Water Authority,VA,1121613,https://www.fairfaxwater.org/waterqualityreport,could_not_read,Fairfax Water serves Fairfax County and nearby areas.,2026-12-09
+TX2270001,City of Austin Water & Wastewater,TX,1115323,https://www.austintexas.gov/water/programs/water-quality-reports,ok,Austin Water posts its yearly reports here.,2026-12-09
+MO6010716,MO American St Louis St Charles Counties,MO,1100000,https://www.amwater.com/moaw/water-quality,could_not_read,Missouri American Water serves St. Louis and St. Charles counties.,2026-12-09
+NY5110526,Suffolk County Water Authority,NY,1100000,https://www.scwa.com/water-quality/water-quality-reports/,could_not_read,Suffolk County Water Authority serves much of Suffolk County.,2026-12-09
+WA5377050,Seattle Public Utilities,WA,1091904,https://www.seattle.gov/utilities/about/reports/water-quality,ok,Seattle Public Utilities posts its yearly reports here.,2026-12-09
+GA1210001,Atlanta,GA,1089893,https://www.atlantawatershed.org/water-quality-reports/,ok,Atlanta's Department of Watershed Management lists yearly reports here.,2026-12-09
+PR0002591,Metropolitano,PR,1077332,https://www.acueductos.pr.gov/en-us,ok,Puerto Rico Aqueduct and Sewer Authority (AAA) links its water quality report from this page.,2026-12-09
+CA4310011,San Jose Water,CA,1039920,https://www.sjwater.com/water-quality/,ok,"San Jose Water is a private company, separate from the City of San Jose.",2026-12-09
+GA1350004,Gwinnett Co. Dept. of Water Resources,GA,975000,https://www.gwinnettcounty.gov/government/departments/water/what-we-do/drinking-water/quality,ok,Gwinnett Water Resources posts its yearly report here.,2026-12-09
+TX2200012,City of Fort Worth,TX,955900,https://www.fortworthtexas.gov/departments/water/water-quality,ok,Fort Worth Water posts yearly reports from 2013 on.,2026-12-09
+IN5249004,Citizens Water - Indianapolis,IN,866928,https://info.citizensenergygroup.com/water/quality/reports,ok,Citizens Energy Group serves Indianapolis and Morgan County.,2026-12-09
+CA3810011,Sfpuc City Distribution Division,CA,848019,https://www.sfpuc.gov/accounts-services/water-quality/annual-triennial-water-quality-reports,ok,SFPUC posts a San Francisco report and a regional system report.,2026-12-09
+FL2161328,Jea Major Grid,FL,826664,https://www.jea.com/waterqualityreport,could_not_read,JEA serves Jacksonville and parts of nearby counties.,2026-12-09
+PA1460073,Aqua PA Main System,PA,822600,https://aquawater.com/all-about-water-wastewater/water-quality/water-quality-reports,ok,Aqua lists a report for each of its Pennsylvania systems.,2026-12-09
+NJ0238001,Veolia Water New Jersey Hackensack,NJ,792713,https://mywater.veolia.us/new-jersey/water-in-my-area/water-quality-reports,could_not_read,Veolia Water New Jersey serves Bergen County and nearby areas.,2026-12-09
+TN0000494,Metro Water Services,TN,778153,https://www.nashville.gov/departments/water/water-quality,ok,Metro Water Services posts its yearly report here.,2026-12-09
+KY0560258,Louisville Water Company,KY,764769,https://louisvillewater.com/ccr,ok,Louisville Water links its yearly reports from this page.,2026-12-09
+OH3102612,Cincinnati Public Water System,OH,750200,https://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/,ok,Greater Cincinnati Water Works posts yearly reports here.,2026-12-09
+TX0710002,El Paso Water Utilities Public Service B,TX,748393,https://www.epwater.org/our-water/water-quality/drinking-water-report,ok,El Paso Water posts its yearly Drinking Water Report here.,2026-12-09
+GA0890001,Dekalb County,GA,743000,https://dekalbcountyga.gov/departments/watershed-management,ok,DeKalb Watershed Management links its yearly report from this page.,2026-12-09
+FL6290327,City of Tampa Water Department,FL,733886,https://www.tampa.gov/water/water-quality/annual-water-quality-reports,ok,The City of Tampa posts yearly reports in English and Spanish.,2026-12-09
+AZ0410112,Tucson City of,AZ,732906,https://www.tucsonaz.gov/Departments/Water/Water-Quality/Water-Quality-Monitoring/Report-Archive/WQ25,ok,Tucson Water lists reports for its main system and smaller systems.,2026-12-09
+GA0670003,Cobb County,GA,695000,https://www.cobbcounty.gov/water/water-stormwater-sewer/water-quality-reports,ok,Cobb County buys its water from the Cobb County-Marietta Water Authority.,2026-12-09
+PA5020039,PA Amer Water Co-Pittsburgh,PA,686000,https://www.amwater.com/paaw/Water-Quality/,could_not_read,Pennsylvania American Water serves the Pittsburgh area.,2026-12-09
+MA3035000,Boston Water and Sewer Commission (MWRA),MA,675647,https://www.bwsc.org/environment-education/water-sewer-and-stormwater/water-system,ok,"Boston's report is made with the MWRA, which supplies the water.",2026-12-09
+CA3310009,Eastern Municipal WD,CA,666581,https://www.emwd.org/ccr,ok,Eastern Municipal Water District posts its yearly report here.,2026-12-09
+OR4100657,Portland Water Bureau,OR,666200,https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality,ok,The Portland Water Bureau posts its yearly Drinking Water Quality Report.,2026-12-09
+TN0000450,"Memphis Light, Gas, & Water",TN,659500,https://www.mlgw.com/about/waterqualityreport,ok,"Memphis Light, Gas and Water posts its yearly report here.",2026-12-09
+OK1020902,Oklahoma City,OK,644000,https://www.okc.gov/ccr,could_not_read,Oklahoma City Utilities posts its yearly report at this address.,2026-12-09
+NC0392010,"Raleigh, City of",NC,640000,https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports,ok,Raleigh Water posts yearly and monthly reports here.,2026-12-09
+MI0001800,Detroit City of,MI,633218,https://detroitmi.gov/departments/detroit-water-and-sewerage-department/dwsd-resources/water-quality-reports,ok,Detroit Water and Sewerage posts its yearly reports here.,2026-12-09
+DC0000002,D.C. Water and Sewer Authority,DC,632323,https://www.dcwater.com/resources/waterquality/testresults,ok,DC Water posts its yearly water quality reports here.,2026-12-09

@@ -1,0 +1,456 @@
+{
+ "built": "2026-12-10",
+ "batch_files": {
+  "batch-1.csv": 53,
+  "batch-2.csv": 53,
+  "batch-3.csv": 53,
+  "batch-4.csv": 50,
+  "batch-5-rechecks.csv": 21,
+  "batch-7.csv": 50,
+  "batch-8.csv": 50,
+  "batch-9.csv": 50,
+  "batch-10.csv": 50,
+  "batch-11-rechecks.csv": 12,
+  "batch-12.csv": 50,
+  "batch-13.csv": 50,
+  "batch-14.csv": 50,
+  "batch-15.csv": 50,
+  "batch-16.csv": 50,
+  "batch-17.csv": 44,
+  "batch-18.csv": 50,
+  "batch-19.csv": 48,
+  "batch-20-withdrawn.csv": 0,
+  "batch-21-withdrawn.csv": 0
+ },
+ "checked_rows": 760,
+ "checked_population": 32970952,
+ "checked_population_percent": 89.1,
+ "linked_rows": 601,
+ "linked_population": 30681731,
+ "linked_population_percent": 82.9,
+ "canada_population": 36991981,
+ "by_report_status": {
+  "could_not_read": 13,
+  "none_found": 159,
+  "ok": 588
+ },
+ "by_lead_test": {
+  "no": 0,
+  "unknown": 721,
+  "yes": 39
+ },
+ "by_province": {
+  "NL": {
+   "rows": 17,
+   "ok": 17,
+   "could_not_read": 0,
+   "none_found": 0,
+   "population_checked": 293894,
+   "province_population": 510550,
+   "percent": 57.6
+  },
+  "PE": {
+   "rows": 5,
+   "ok": 3,
+   "could_not_read": 0,
+   "none_found": 2,
+   "population_checked": 80194,
+   "province_population": 154331,
+   "percent": 52.0
+  },
+  "NS": {
+   "rows": 39,
+   "ok": 7,
+   "could_not_read": 0,
+   "none_found": 32,
+   "population_checked": 884644,
+   "province_population": 969383,
+   "percent": 91.3
+  },
+  "NB": {
+   "rows": 34,
+   "ok": 18,
+   "could_not_read": 0,
+   "none_found": 16,
+   "population_checked": 489650,
+   "province_population": 775610,
+   "percent": 63.1
+  },
+  "QC": {
+   "rows": 183,
+   "ok": 163,
+   "could_not_read": 2,
+   "none_found": 18,
+   "population_checked": 7177450,
+   "province_population": 8501833,
+   "percent": 84.4
+  },
+  "ON": {
+   "rows": 237,
+   "ok": 214,
+   "could_not_read": 4,
+   "none_found": 19,
+   "population_checked": 13833639,
+   "province_population": 14223942,
+   "percent": 97.3
+  },
+  "MB": {
+   "rows": 29,
+   "ok": 23,
+   "could_not_read": 0,
+   "none_found": 6,
+   "population_checked": 1049113,
+   "province_population": 1342153,
+   "percent": 78.2
+  },
+  "SK": {
+   "rows": 21,
+   "ok": 19,
+   "could_not_read": 1,
+   "none_found": 1,
+   "population_checked": 716228,
+   "province_population": 1132505,
+   "percent": 63.2
+  },
+  "AB": {
+   "rows": 86,
+   "ok": 30,
+   "could_not_read": 5,
+   "none_found": 51,
+   "population_checked": 3903319,
+   "province_population": 4262635,
+   "percent": 91.6
+  },
+  "BC": {
+   "rows": 106,
+   "ok": 92,
+   "could_not_read": 1,
+   "none_found": 13,
+   "population_checked": 4486851,
+   "province_population": 5000879,
+   "percent": 89.7
+  },
+  "YT": {
+   "rows": 1,
+   "ok": 1,
+   "could_not_read": 0,
+   "none_found": 0,
+   "population_checked": 28201,
+   "province_population": 40232,
+   "percent": 70.1
+  },
+  "NT": {
+   "rows": 1,
+   "ok": 0,
+   "could_not_read": 0,
+   "none_found": 1,
+   "population_checked": 20340,
+   "province_population": 41070,
+   "percent": 49.5
+  },
+  "NU": {
+   "rows": 1,
+   "ok": 1,
+   "could_not_read": 0,
+   "none_found": 0,
+   "population_checked": 7429,
+   "province_population": 36858,
+   "percent": 20.2
+  }
+ },
+ "provinces_loaded": [
+  "AB",
+  "BC",
+  "CA",
+  "FN",
+  "MB",
+  "NB",
+  "NL",
+  "NS",
+  "NT",
+  "NU",
+  "ON",
+  "PE",
+  "QC",
+  "SK",
+  "YT"
+ ],
+ "places_total": 4893,
+ "csd_types": {
+  "IRI": 836,
+  "T": 697,
+  "MÉ": 652,
+  "VL": 497,
+  "RM": 405,
+  "V": 229,
+  "TP": 195,
+  "RDA": 159,
+  "CY": 152,
+  "P": 141,
+  "PE": 138,
+  "MU": 102,
+  "SNO": 86,
+  "MD": 74,
+  "NO": 72,
+  "SV": 51,
+  "DM": 49,
+  "CT": 42,
+  "RV": 40,
+  "HAM": 37,
+  "FD": 35,
+  "SC": 28,
+  "TV": 27,
+  "S-É": 16,
+  "VN": 14,
+  "SÉ": 13,
+  "C": 11,
+  "NV": 11,
+  "NH": 11,
+  "TC": 9,
+  "RCR": 8,
+  "SET": 8,
+  "SM": 6,
+  "ID": 5,
+  "RGM": 4,
+  "CG": 4,
+  "M": 3,
+  "SA": 3,
+  "CC": 3,
+  "SG": 3,
+  "CV": 2,
+  "CU": 2,
+  "IGD": 2,
+  "MRM": 1,
+  "IM": 1,
+  "GR": 1,
+  "TWL": 1,
+  "NL": 1,
+  "LGD": 1,
+  "TAL": 1,
+  "TK": 1,
+  "RMU": 1,
+  "CN": 1,
+  "VC": 1
+ },
+ "fsa_total": 1643,
+ "fsa_one_place": 1006,
+ "fsa_2_to_4": 428,
+ "fsa_5_plus": 209,
+ "places_without_a_2021_count": 63,
+ "edits_applied": {
+  "places": 219,
+  "provinces": 0
+ },
+ "edit_problems": [],
+ "lead_offer_lines": 39,
+ "lead_offer_with_condition": 36,
+ "refused_rows": [],
+ "rows_replaced_by_a_later_file": 33,
+ "not_researched_rows_skipped": 49,
+ "lead_test_set_to_unknown": 0,
+ "province_rows_refused": [],
+ "non_https_urls": [],
+ "water_json_bytes": 332358,
+ "top25": [
+  {
+   "name": "Toronto",
+   "province": "ON",
+   "population": 2794356,
+   "supplier": "City of Toronto (Toronto Water)",
+   "report_url": "https://www.toronto.ca/services-payments/water-environment/tap-water-in-toronto/tap-water-quality-system-reports/",
+   "report_status": "ok"
+  },
+  {
+   "name": "Montréal",
+   "province": "QC",
+   "population": 1762949,
+   "supplier": "Ville de Montréal",
+   "report_url": "https://montreal.ca/articles/qualite-et-usage-de-leau-potable-rapports-et-bilans-27872",
+   "report_status": "ok"
+  },
+  {
+   "name": "Calgary",
+   "province": "AB",
+   "population": 1306784,
+   "supplier": "City of Calgary",
+   "report_url": "https://www.calgary.ca/water/drinking-water/water-quality-water-hardness-water-data.html",
+   "report_status": "ok"
+  },
+  {
+   "name": "Ottawa",
+   "province": "ON",
+   "population": 1017449,
+   "supplier": "City of Ottawa",
+   "report_url": "https://ottawa.ca/en/residents/water-and-environment/drinking-water/drinking-water-quality-annual-reports-and-test-results",
+   "report_status": "ok"
+  },
+  {
+   "name": "Edmonton",
+   "province": "AB",
+   "population": 1010899,
+   "supplier": "EPCOR Water (Edmonton)",
+   "report_url": "https://www.epcor.com/ca/en/ab/edmonton/safety/water-quality/water-quality-reports.html",
+   "report_status": "ok"
+  },
+  {
+   "name": "Winnipeg",
+   "province": "MB",
+   "population": 749607,
+   "supplier": "City of Winnipeg",
+   "report_url": "https://legacy.winnipeg.ca/waterandwaste/water/qualityReport.stm",
+   "report_status": "ok"
+  },
+  {
+   "name": "Mississauga",
+   "province": "ON",
+   "population": 717961,
+   "supplier": "Region of Peel",
+   "report_url": "https://www.peelregion.ca/water/drinking-water/water-quality/water-quality-reports",
+   "report_status": "ok"
+  },
+  {
+   "name": "Vancouver",
+   "province": "BC",
+   "population": 662248,
+   "supplier": "City of Vancouver",
+   "report_url": "https://vancouver.ca/home-property-development/drinking-water-monitoring-and-results.aspx",
+   "report_status": "ok"
+  },
+  {
+   "name": "Brampton",
+   "province": "ON",
+   "population": 656480,
+   "supplier": "Region of Peel",
+   "report_url": "https://www.peelregion.ca/water/drinking-water/water-quality/water-quality-reports",
+   "report_status": "ok"
+  },
+  {
+   "name": "Hamilton",
+   "province": "ON",
+   "population": 569353,
+   "supplier": "City of Hamilton",
+   "report_url": "https://www.hamilton.ca/home-neighbourhood/water-wastewater-stormwater/water-treatment-distribution/drinking-water-0",
+   "report_status": "ok"
+  },
+  {
+   "name": "Surrey",
+   "province": "BC",
+   "population": 568322,
+   "supplier": "City of Surrey",
+   "report_url": "https://www.surrey.ca/services-payments/water-drainage-sewer/water/water-quality",
+   "report_status": "ok"
+  },
+  {
+   "name": "Québec",
+   "province": "QC",
+   "population": 549459,
+   "supplier": "Ville de Québec",
+   "report_url": "https://www.ville.quebec.qc.ca/apropos/planification-orientations/environnement/eau/gestion_eau/qualite.aspx",
+   "report_status": "ok"
+  },
+  {
+   "name": "Halifax",
+   "province": "NS",
+   "population": 439819,
+   "supplier": "Halifax Water",
+   "report_url": "https://halifaxwater.ca/publications-reports",
+   "report_status": "ok"
+  },
+  {
+   "name": "Laval",
+   "province": "QC",
+   "population": 438366,
+   "supplier": "Ville de Laval",
+   "report_url": "",
+   "report_status": "none_found"
+  },
+  {
+   "name": "London",
+   "province": "ON",
+   "population": 422324,
+   "supplier": "City of London",
+   "report_url": "https://london.ca/living-london/water-environment/water-system",
+   "report_status": "ok"
+  },
+  {
+   "name": "Markham",
+   "province": "ON",
+   "population": 338503,
+   "supplier": "Region of York",
+   "report_url": "https://www.york.ca/environment/water-and-wastewater/drinking-water-quality-and-monitoring",
+   "report_status": "ok"
+  },
+  {
+   "name": "Vaughan",
+   "province": "ON",
+   "population": 323103,
+   "supplier": "Region of York",
+   "report_url": "https://www.york.ca/environment/water-and-wastewater/drinking-water-quality-and-monitoring",
+   "report_status": "ok"
+  },
+  {
+   "name": "Gatineau",
+   "province": "QC",
+   "population": 291041,
+   "supplier": "Ville de Gatineau",
+   "report_url": "https://www.gatineau.ca/portail/default.aspx?p=guichet_municipal%2Feau_potable%2Fqualite_eau_potable",
+   "report_status": "ok"
+  },
+  {
+   "name": "Saskatoon",
+   "province": "SK",
+   "population": 266141,
+   "supplier": "City of Saskatoon",
+   "report_url": "https://www.saskatoon.ca/services-residents/power-water-sewer/drinking-water/water-quality-characteristics",
+   "report_status": "ok"
+  },
+  {
+   "name": "Kitchener",
+   "province": "ON",
+   "population": 256885,
+   "supplier": "Region of Waterloo (with Kitchener Utilities)",
+   "report_url": "https://www.regionofwaterloo.ca/water-reports",
+   "report_status": "ok"
+  },
+  {
+   "name": "Longueuil",
+   "province": "QC",
+   "population": 254483,
+   "supplier": "Ville de Longueuil",
+   "report_url": "https://longueuil.quebec/fr/services/eau/eau-potable",
+   "report_status": "ok"
+  },
+  {
+   "name": "Burnaby",
+   "province": "BC",
+   "population": 249125,
+   "supplier": "City of Burnaby",
+   "report_url": "https://www.burnaby.ca/services-and-payments/water-and-sewers/drinking-water",
+   "report_status": "ok"
+  },
+  {
+   "name": "Windsor",
+   "province": "ON",
+   "population": 229660,
+   "supplier": "Windsor Utilities Commission (ENWIN)",
+   "report_url": "https://www.enwin.com/water/windsor-utilities-commission/drinking-water-quality-reports",
+   "report_status": "ok"
+  },
+  {
+   "name": "Regina",
+   "province": "SK",
+   "population": 226404,
+   "supplier": "City of Regina",
+   "report_url": "https://www.regina.ca/home-property/water/water/quality-protection/",
+   "report_status": "ok"
+  },
+  {
+   "name": "Oakville",
+   "province": "ON",
+   "population": 213759,
+   "supplier": "Halton Region",
+   "report_url": "https://www.halton.ca/for-residents/water-and-wastewater-services/drinking-water/water-quality-reports",
+   "report_status": "ok"
+  }
+ ]
+}

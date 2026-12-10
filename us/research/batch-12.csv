@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+TX1010056,Clear Lake City Water Authority,TX,89702,https://www.clcwa.org/ccr-water-quality,ok,This page lists reports for the authority and two water districts it serves.,2026-12-10
+CA4510005,City of Redding,CA,89628,https://www.cityofredding.gov/government/departments/water/index.php,ok,,2026-12-10
+CA3110025,Placer CWA - Foothill,CA,89544,https://www.pcwa.net/services/water-quality,ok,This page lists a report for each Placer County Water Agency service area.,2026-12-10
+MO1010714,MO American St Joseph,MO,89171,,none_found,,2026-12-10
+NH1621010,Pennichuck Water Works,NH,89073,https://pennichuck.com/water_system_category/water-quality-report/,could_not_read,,2026-12-10
+PA1460046,PA American Norristown,PA,88885,https://www.amwater.com/paaw/Water-Quality/,could_not_read,,2026-12-10
+MA3149000,Lawrence Water Works,MA,88877,https://cityoflawrence.com/321/Water-Sewer-Department,ok,,2026-12-10
+RI1559511,Kent County Water Authority,RI,88779,https://www.kentcountywater.org/water-quality-reports.aspx,ok,,2026-12-10
+WA5351900,Marysville Utilities,WA,88589,https://marysvillewa.gov/1185/Drinking-water-quality,ok,,2026-12-10
+MA3207000,Newton Water Dept. (MWRA),MA,88415,https://www.newtonma.gov/government/public-works/water-sewer-division/drinking-water-information,could_not_read,Newton buys its water from the MWRA.,2026-12-10
+FL4130977,"North Miami, City of",FL,88349,https://northmiamifl.gov/271/Consumer-Confidence-Report,ok,,2026-12-10
+OR4100081,"Beaverton, City of",OR,88045,https://www.beavertonoregon.gov/water-quality-reports-archive,ok,,2026-12-10
+TX0210001,City of Bryan,TX,87816,https://www.bryantx.gov/water-services/water-quality-reports/,ok,,2026-12-10
+FL6531992,Winter Haven Water Department,FL,87537,https://mywinterhaven.com/Archive.aspx?AMID=39,ok,,2026-12-10
+FL3640275,"Daytona Beach, City of",FL,87534,https://www.daytonabeach.gov/WaterQualityReport,ok,This city address opens the city's current water quality report.,2026-12-10
+AZ0411128,Epcor - San Tan,AZ,87435,https://www.epcor.com/us/en/az/safety/water-quality/water-quality-reports.html,ok,This page lists a report for each EPCOR Arizona water system.,2026-12-10
+UTAH18023,South Jordan City,UT,87356,https://www.sjc.utah.gov/331/Water-Quality,ok,,2026-12-10
+UTAH29011,Ogden City Water System,UT,87267,https://www.ogdencity.gov/519/Water-Quality-Report,ok,,2026-12-10
+SC4220006,SJWD Middle Tyger WTP (4220006),SC,87259,,none_found,,2026-12-10
+GA2470000,Rockdale Co. Water System,GA,87156,https://www.rockdalewaterresources.com/annual-drinking-water-quality-report-ccr/,ok,,2026-12-10
+IL0971900,Waukegan,IL,87149,https://www.waukeganil.gov/555/Reports,could_not_read,,2026-12-10
+TN0000743,West Wilson Utility District,TN,86978,https://westwilsonutility.com/water-quality-and-ccr,ok,,2026-12-10
+GA1130001,Fayette County,GA,86934,https://fayettecountyga.gov/departments/water_system/compliance_reporting.php,ok,,2026-12-10
+NJ1506001,Brick Township MUA,NJ,86898,https://www.brickmua.com/resources/water_quality/consumer_confidence_report.php,ok,,2026-12-10
+MN1690011,Duluth,MN,86859,https://duluthmn.gov/public-works-utilities/utilities/water/water-quality-report/,ok,,2026-12-10
+CA3710029,Olivenhain MWD,CA,86458,https://www.olivenhain.com/your-water-supplies/potable-water/,ok,Olivenhain buys its water from the San Diego County Water Authority.,2026-12-10
+CA3610012,"Chino, City of",CA,86435,https://www.cityofchino.org/443/Water-Quality-Report,ok,"This is the City of Chino, not Chino Hills.",2026-12-10
+TX0110013,Aqua WSC,TX,86325,https://www.aquawsc.com/reports/,could_not_read,,2026-12-10
+NC0368010,Orange Water & Sewer Authority,NC,86300,https://www.owasa.org/water/,could_not_read,,2026-12-10
+AR0000507,Fort Smith Water Utilities,AR,86209,https://www.fortsmithar.gov/government/departments/water-utilities/water/water-reports,could_not_read,,2026-12-10
+AL0000737,Bessemer Water Service,AL,86091,,none_found,,2026-12-10
+CA3310049,Western MWD,CA,86062,https://westernwaterca.gov/259/Water-Quality,ok,,2026-12-10
+TX0310002,Harlingen Water Works System,TX,85900,https://www.hwws.com/ccr/,could_not_read,,2026-12-10
+MI0006690,Troy,MI,85854,https://troymi.gov/departments/public_works/water_and_sewer/,ok,,2026-12-10
+IA9778054,Sioux City Water Supply,IA,85791,https://www.sioux-city.org/784/Water-Quality-Information,ok,,2026-12-10
+NY0100198,Latham Water District,NY,85590,https://www.colonie.org/departments/lathamwater/,could_not_read,,2026-12-10
+FL4061121,"Plantation, East ; Central",FL,85496,https://www.plantation.org/government/departments/utilities,could_not_read,,2026-12-10
+TX1080004,City of Edinburg,TX,85224,https://www.cityofedinburg.com/departments/utilities/water_quality_report.php,ok,,2026-12-10
+IN5241005,Indiana American Water - Johnson County,IN,85065,https://amwater.com/inaw/water-quality/water-quality-reports,could_not_read,,2026-12-10
+LA1019029,City of Lake Charles Water System,LA,85000,https://www.cityoflakecharles.com/238/Water,ok,,2026-12-10
+CA3910005,"Manteca, City of",CA,84928,https://www.manteca.gov/435/Water-Reports,ok,,2026-12-10
+CA2810003,"Napa, City of",CA,84804,https://www.cityofnapa.org/603/Water-Quality,ok,,2026-12-10
+CA3310020,Indio Water Authority,CA,84757,https://www.indio.org/departments/indio-water-authority/engineering-water-resources/water-quality,could_not_read,,2026-12-10
+TN0000128,Columbia Power & Water Systems,TN,84617,https://www.cpws.com/water/ccr/,ok,,2026-12-10
+CA4210004,Goleta Water District,CA,84462,https://www.goletawater.com/water-quality/consumer-confidence-report/,ok,,2026-12-10
+MD0080049,Waldorf - Charles County DPW,MD,84296,https://www.charlescountymd.gov/services/public-works-utilities/water-quality-reports,could_not_read,,2026-12-10
+CA3010037,Yorba Linda Water District,CA,84292,https://www.ylwd.com/services/your-water/water-quality/water-quality-reports/,ok,,2026-12-10
+MI0007040,Westland,MI,84094,https://www.cityofwestland.com/Archive.aspx?AMID=44,ok,,2026-12-10
+CA1910001,City of Alhambra,CA,83750,https://www.alhambraca.gov/Archive.aspx?AMID=41,ok,,2026-12-10
+GA1530007,Warner Robins,GA,83705,,none_found,,2026-12-10
