@@ -117,14 +117,21 @@ digit>.json`, `us/data/us-map.v1.json` (map paths, same order as the
 systems), `us/data/systems.csv` (one row per system; 5.9 MB, rebuilt by `02`, not
 committed: see `.gitignore`), `us/data/systems-checked.csv` (every
 hand-checked row; this IS committed). Report links come from
-hand-checked `us/research/batch-*.csv` files: 923 systems checked, 908 with a report
-link on Dec 10, 2026, serving 56.9 percent of the people in EPA's count. A
+hand-checked `us/research/batch-*.csv` files: 1,917 systems checked, 1,853 with a report
+link on Dec 11, 2026, serving 68.3 percent of the people in EPA's count. Systems
+ranked 1 to 2,000 by people served are researched (batches 01 to 40; third round:
+ranks 951 to 1,300 in `batch-20.csv` to `batch-26.csv`, browser rechecks
+`batch-26r1-rechecks.csv` to `batch-26r4-rechecks.csv`; fourth and fifth rounds,
+Dec 11, 2026: ranks 1,301 to 2,000 in `batch-27.csv` to `batch-40.csv`, browser
+rechecks `batch-33r1` to `batch-33r5` and `batch-40r1` to `batch-40r5`). A
 later row whose note starts "not researched" withdraws an earlier row for the
 same system (`batch-95-withdrawn.csv`: Birmingham and Kansas City;
 `batch-96-withdrawn.csv`: Bessemer, still withdrawn, and Cal Water
 Hermosa/Redondo, which has a link again from `batch-99b-rechecks.csv`;
 `batch-99z-withdrawn.csv`: Paramount CA; their addresses were not confirmed
-on an opened page). The page fetches all ten
+on an opened page; `batch-33w-withdrawn.csv` and `batch-40w-withdrawn.csv`:
+eight systems for the same reason; rows in the `batch-26r*`, `batch-33r*` and
+`batch-40r*` rechecks that start "not researched" also have no link). The page fetches all ten
 ZIP files on the first ZIP code search, so no part of a ZIP code reaches the
 file host. Sources, licence
 text and how to refresh: `us/SOURCES.md`. Scripts: `us/pipeline/01` to `05`.
