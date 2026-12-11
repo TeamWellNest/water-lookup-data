@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+SC3210004,West Columbia City of (3210004),SC,34028,https://westcolumbiasc.gov/ccr/,ok,,2026-12-10
+WA5322500,Edmonds City of,WA,34023,https://www.edmondswa.gov/services/sustainability/water/water_quality,ok,Edmonds buys its drinking water from the City of Everett through the Alderwood Water District.,2026-12-10
+FL3480204,"Ocoee, City of (2 WPS)",FL,34000,https://www.ocoee.org/Archive.aspx?AMID=59,ok,,2026-12-10
+MA4171000,Marshfield Water Department,MA,34000,https://www.marshfield-ma.gov/departments/public_works/water/water_quality_reports.php,ok,,2026-12-10
+MO3079500,Fort Leonard Wood,MO,34000,,none_found,,2026-12-10
+NE3101906,"Kearney, City of",NE,34000,https://cityofkearney.org/1973/Annual-Water-Quality-Report,ok,,2026-12-10
+NH1051010,Aquarion Water/NH,NH,34000,https://www.aquarionwater.com/water-quality/water-quality-reports,ok,"This page lists reports for Aquarion's water systems in Connecticut, Massachusetts and New Hampshire.",2026-12-10
+NY2212214,Fort Drum,NY,34000,https://home.army.mil/drum/about/fort-drum-water-quality-report,ok,,2026-12-10
+NY2902845,Plainview WD,NY,34000,https://plainviewwater.org/news/water-quality-reports/,ok,,2026-12-10
+NY2912267,Port Washington WD,NY,34000,https://pwwd.org/about/water-quality/,ok,,2026-12-10
+TX0790133,City of Fulshear,TX,34000,https://www.fulsheartexas.gov/about-us/departments-h-z/public-works/utilities/resources-links,could_not_read,,2026-12-10
+IN5246020,Michigan City Department of Water Works,IN,33996,https://michigancityin.gov/city-departments/water-works/,ok,,2026-12-10
+CT0608011,CTWC - Shoreline Region-Guilford System,CT,33975,https://www.ctwater.com/water-quality/water-quality-reports/,ok,"This page lists a water quality report for each Connecticut Water system, including Guilford.",2026-12-10
+WI1130258,Sun Prairie Utilities,WI,33966,https://www.sunprairieutilities.com/water-quality/,ok,,2026-12-10
+IN5279020,Indiana American Water - West Lafayette,IN,33960,https://amwater.com/inaw/water-quality/water-quality-reports,could_not_read,,2026-12-10
+PR0004695,Cidra Urbano,PR,33957,https://appweb.acueductospr.com/AAA_Informes/Methods/GetReport,could_not_read,,2026-12-10
+OR4101511,Oregon City,OR,33940,https://www.orcity.org/1514/Water-Quality-Report,ok,,2026-12-10
+CA3310016,"Hemet, City of",CA,33828,https://www.hemetca.gov/654/Water-Quality,ok,,2026-12-10
+CA4310013,Stanford University,CA,33827,https://suwater.stanford.edu/drinking-water/annual-water-quality-reports,ok,,2026-12-10
+MI0004455,Monroe South County,MI,33816,https://www.monroemi.gov/c_i_t_y_h_a_l_l/departments/water__wastewater/water_quality_reports,ok,,2026-12-10
+MI0005480,"Port Huron, City of",MI,33800,https://www.porthuron.org/government/departments/public_works/divisions/water_filtration_wastewater_treatment.php,ok,,2026-12-10
+CO0134150,Durango City of,CO,33787,https://www.durangoco.gov/1821/Consumer-Confidence-Reports,ok,,2026-12-10
+MN1270004,Brooklyn Center,MN,33782,https://www.brooklyncentermn.gov/government/departments/fiscal-support-services/utility-billing/water-quality-report,could_not_read,,2026-12-10
+FL4060282,Cooper City,FL,33752,https://www.coopercity.gov/waterqualityreport,could_not_read,,2026-12-10
+GA1210003,East Point,GA,33712,,none_found,,2026-12-10
+WA5307900,Bothell Water City of,WA,33698,https://bothellwa.gov/941/Water-Quality-Report,ok,,2026-12-10
+TN0000396,Lenoir City Utility Board,TN,33675,https://www.lcub.com/water/water-quality-report/,ok,,2026-12-10
+CA1910083,"Manhattan Beach-City, Water Dept.",CA,33673,https://www.manhattanbeach.gov/departments/public-works/utilities-division/water-systems/treatment/annual-water-quality-report,could_not_read,,2026-12-10
+KY0300387,Daviess Co Water District,KY,33655,,none_found,,2026-12-10
+MA4001000,Abington/Rockland Joint WTR. Works,MA,33647,https://rockland-ma.gov/546/CONSUMER-CONFIDENCE-REPORTS-CCRs,ok,,2026-12-10
+NM3520608,Carlsbad Municipal Water System,NM,33626,https://www.cityofcarlsbadnm.com/water-department,could_not_read,,2026-12-10
+GA1570117,Jackson County Water & Sewer Authority,GA,33601,https://jcwsa.com/water-quality-report,ok,,2026-12-10
+IL0431250,Woodridge,IL,33566,https://www.woodridgeil.gov/my_government/public_works/water/index.php,ok,,2026-12-10
+UTAH06002,Clearfield City Water System,UT,33540,,none_found,,2026-12-10
+MA2101000,Franklin Water Department,MA,33399,https://franklinma.gov/635/Water-Quality,ok,,2026-12-10
+VA3730750,"Petersburg, City of",VA,33394,https://www.petersburgva.gov/859/Consumer-Confidence-Reports,ok,,2026-12-10
+AL0000029,"Daphne, Utilities Board of the City of",AL,33372,https://daphneutilities.com/water/,ok,,2026-12-10
+SC3910002,Easley Combined UTIL (Sc3910002),SC,33356,https://www.easleyutilities.com/water,ok,,2026-12-10
+KY0820369,Meade County Water District,KY,33313,https://meadecountywater.com/water_quality/index.php,ok,,2026-12-10
+CA1910127,"Covina-City, Water Dept.",CA,33300,https://covinaca.gov/city-departments/water-division/,could_not_read,,2026-12-10
+OH2501303,Gahanna City PWS,OH,33258,https://gahanna.gov/224/Public-Utilities,ok,,2026-12-10
+IL0971750,Vernon Hills - Lake Co PW,IL,33207,https://www.lakecountyil.gov/359/Water-Quality-Reports,could_not_read,,2026-12-10
+MI0000940,Brownstown Township,MI,33194,https://www.brownstown-mi.org/government/township_departments/public_works/water_quality_reports.php,ok,,2026-12-10
+SC0210003,North Augusta City of (Sc0210003),SC,33185,https://www.northaugustasc.gov/government/city-departments/public-services/water-production,could_not_read,,2026-12-10
+PA1090074,PA American Water Co Yardley,PA,33171,https://amwater.com/paaw/water-quality/water-quality-reports,could_not_read,,2026-12-10
+MI0003470,Jackson,MI,33165,https://www.cityofjackson.org/1567/Water-Quality-Reports,ok,,2026-12-10
+MA3199000,Needham Water Dept,MA,33130,https://www.needhamma.gov/298/Drinking-Water-Quality,ok,,2026-12-10
+IL0894830,St Charles,IL,33103,https://www.stcharlesil.gov/Government/Departments/Public-Works/Environmental-Services-Division/Water-Quality,could_not_read,,2026-12-10
+UTAH18017,Midvale City Water System,UT,33005,https://www.midvale.utah.gov/government/departments/public_works/public_utilities_divisions/index.php,ok,,2026-12-10
+FL6511255,New Port Richey Water Dept,FL,33000,https://www.cityofnewportrichey.org/Departments/Public-Works/Water-Production,could_not_read,,2026-12-10
