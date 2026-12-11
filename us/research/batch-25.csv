@@ -1,0 +1,51 @@
+pwsid,name,state,population,report_url,report_status,note,checked
+AZ0408020,Kingman Municipal Water,AZ,45000,https://www.cityofkingman.gov/government/departments/public-works/water-c-c-r,could_not_read,,2026-12-10
+IL0010650,Quincy,IL,45000,https://www.quincyil.gov/Government/City-Departments/Utilities,ok,The City of Quincy Department of Utilities posts a report for each year.,2026-12-10
+IL0370100,Dekalb,IL,45000,https://cityofdekalb.com/383/Utility-Reports,ok,,2026-12-10
+IL0430350,Elmhurst,IL,45000,https://www.elmhurst.org/services/public_works/utility_division/index.php,ok,Elmhurst buys Lake Michigan water through the DuPage Water Commission.,2026-12-10
+NY0301665,Endicott Municipal Water Works,NY,45000,https://endicottny.gov/endicott-water-report,ok,,2026-12-10
+NY2902823,Freeport (V),NY,45000,https://www.freeportny.gov/36/Water,ok,The Village of Freeport also keeps older reports in an archive.,2026-12-10
+PA2408001,Hca Hazleton Division,PA,45000,https://hcawater.org/,ok,This page lists a report for each of the authority's divisions.,2026-12-10
+OH0900715,Fairfield City PWS,OH,44907,https://fairfield-city.org/289/Drinking-Water-Consumer-Confidence-Repor,ok,,2026-12-10
+FL6280250,Sebring Water ; Sewer System,FL,44900,https://www.mysebring.com/276/Water-Quality,ok,,2026-12-10
+CA1510015,Oildale MWC,CA,44899,https://www.oildalewater.com/community-reports,ok,,2026-12-10
+IL1970800,Plainfield,IL,44762,https://www.plainfieldil.gov/departments/public-works/water-division,could_not_read,,2026-12-10
+GA1270000,Brunswick,GA,44739,https://bgjwsc.org/departments/water/waterqualityreport/,ok,The Brunswick-Glynn Joint Water and Sewer Commission runs this system.,2026-12-10
+CA1910047,Hawthorne-City Water Dept.,CA,44718,,none_found,,2026-12-10
+NY2902854,South Farmingdale WD,NY,44700,https://sfwater.com/news/water-quality-reports/,ok,,2026-12-10
+AL0000577,"Gadsden, the WWSB of the City of",AL,44637,https://gadsdenwater.org/environmentalreporting/,ok,,2026-12-10
+MN1140008,Moorhead,MN,44583,https://www.mpsutility.com/index.php/en/drinking-water-reports,ok,Moorhead Public Service provides the city's water.,2026-12-10
+IL1610450,Moline,IL,44500,https://www.moline.il.us/465/Water-Quality-Information,ok,,2026-12-10
+MA3258000,Salem Water Department,MA,44480,https://www.salemma.gov/Archive.aspx?AMID=43,ok,Salem's water comes from the Salem and Beverly Water Supply Board.,2026-12-10
+IL0430600,Lombard,IL,44476,https://www.villageoflombard.org/262/Water,ok,,2026-12-10
+AL0000899,US Army Garrison-Redstone Arsenal,AL,44472,,none_found,,2026-12-10
+KY0100011,Ashland Water Works,KY,44402,https://www.ashlandky.gov/departments/engineering_and_utilities/utilities/water/consumer_confidence_reports.php,ok,,2026-12-10
+NJ0415002,Aqua NJ - Blackwood,NJ,44396,https://www.aquawater.com/all-about-water-wastewater/water-quality/water-quality-reports,ok,Aqua lets you search its reports for your area.,2026-12-10
+WI4200469,Fond Du Lac Waterworks,WI,44303,https://www.fdl.wi.gov/water/water-quality/water-reports/,could_not_read,,2026-12-10
+NH0501010,Concord Water Dept,NH,44215,https://www.concordnh.gov/566/Water-Quality,ok,,2026-12-10
+IN5229015,Indiana American Water - Noblesville,IN,44188,https://amwater.com/inaw/water-quality/water-quality-reports,could_not_read,,2026-12-10
+FL3480409,University of Central Florida,FL,44103,https://energy.ucf.edu/consumer-confidence-report/,ok,This system serves the University of Central Florida campus.,2026-12-10
+MI0005850,"Saginaw, City of",MI,44058,https://www.saginaw-mi.com/447/Water-Quality,ok,,2026-12-10
+KY0980575,Mountain Water Dist,KY,44057,,none_found,,2026-12-10
+CO0130133,Bancroft Clover WSD,CO,44000,https://bancroftclover.com/water-quality/,ok,The district buys its water from Denver Water.,2026-12-10
+LA1087001,St Bernard Parish Waterworks,LA,44000,https://www.sbpg.net/Archive.aspx?AMID=45,ok,,2026-12-10
+MI0000450,Battle Creek - Verona System,MI,43975,https://battlecreekmi.gov/227/Water-Service,ok,The Verona well field supplies Battle Creek's water.,2026-12-10
+MA1236000,Pittsfield DPU Water Dept,MA,43927,https://www.pittsfieldma.gov/600/Water-Quality,ok,,2026-12-10
+NJ1215001,North Brunswick W Dept,NJ,43905,https://www.northbrunswicknj.gov/Archive.aspx?AMID=41,ok,,2026-12-10
+OH2100311,Delaware City PWS,OH,43895,https://www.cityofdelawareoh.gov/Government/Departments/Public-Utilities,ok,,2026-12-10
+CA4910014,"Rohnert Park, City of",CA,43821,https://www.rpcity.ca.gov/Archive.aspx?AMID=37,ok,,2026-12-10
+CA3410008,Elk Grove Water District,CA,43813,https://www.egwd.org/publications/,ok,,2026-12-10
+CA1310004,"El Centro, City of",CA,43772,https://www.cityofelcentro.org/Archive.aspx?AMID=38,ok,,2026-12-10
+WA5394350,Wenatchee City of,WA,43690,https://www.wenatcheewa.gov/government/public-works/water/water-quality,could_not_read,,2026-12-10
+TX0910006,City of Sherman,TX,43645,https://www.ci.sherman.tx.us/273/Water-Production,ok,,2026-12-10
+CA3310007,Coachella Water Authority,CA,43590,https://www.coachella.org/departments/public-works-department/water-operations/water-reports,could_not_read,,2026-12-10
+WA5336350,Issaquah Water System,WA,43584,https://www.issaquahwa.gov/490/Water-Quality,could_not_read,,2026-12-10
+TX1050003,Texas State University - San Marcos,TX,43552,https://www.facilities.txst.edu/services/utilities/drinking-water.html,ok,This system serves the Texas State University campus.,2026-12-10
+CA3310008,Mission Springs WD,CA,43484,https://www.mswd.org/267/Water-Quality-Reports,ok,Reports are posted in English and Spanish.,2026-12-10
+MS0180008,City of Hattiesburg,MS,43449,https://www.hattiesburgms.com/cityservices/water-sewer/,ok,,2026-12-10
+OH5703612,Huber Heights Public Water System,OH,43439,https://www.hhoh.org/572/Reports-Findings,ok,,2026-12-10
+AR0000272,Liberty Utilities,AR,43438,https://arkansas.libertyutilities.com/pine-bluff/residential/safety/water/water-quality-residential-arkansas-water-liberty.html,ok,This page lists a report for each Liberty system in the area.,2026-12-10
+CA0710007,Diablo Water District,CA,43357,https://www.diablowater.gov/water-quality,ok,,2026-12-10
+TN0000666,Springfield Water System,TN,43338,https://www.springfieldtn.gov/210/Water-Wastewater,ok,,2026-12-10
+PA5100012,PA American Water Co Butler,PA,43286,https://www.amwater.com/paaw/WQReports,could_not_read,,2026-12-10
+PA6370034,PA Amer Water Co New Castle,PA,43279,https://www.amwater.com/paaw/WQReports,could_not_read,,2026-12-10
