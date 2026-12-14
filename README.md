@@ -31,6 +31,7 @@ checked. Built and maintained by WellNestHQ Inc.
 | `data/places-checked.csv` | Source of truth for the hand-checked rows, sorted by province then population. Columns: `csduid,name,province,population,supplier,report_url,report_status,lead_test,lead_url,note,checked,lead_note`. |
 | `research/batch-6-edits.csv` | **The place for hand corrections.** `csduid` plus only the columns being overridden, applied last by `03_assemble.py`, field by field: an empty cell changes nothing, the word `(empty)` clears the field. It sets every place's `note` (one plain sentence a resident needs, 120 characters at most, or empty) and `lead_note` (the condition on a free lead test in a few words, such as "homes built before 1960"). `research/provinces-edits.csv` does the same for the province rows, by `code`. |
 | `data/provinces.csv` | Source of truth for the province and territory rows plus a `CA` row (Health Canada's lead page). Columns: `code,name,agency,page_url,page_status,finder_url,finder_status,note,checked`. |
+| `us/data/states.csv` | Source of truth for the United States state table (50 states, DC, PR, GU, VI, AS, MP): each one's drinking water agency, its drinking water page and its look-up tool. Same columns as `data/provinces.csv`. Built by `us/pipeline/05_assemble.py` from `us/research/states.csv`, then `us/research/states-rechecks.csv` (a row replaces the row for the same code), then the optional `us/research/states-edits.csv` (hand corrections by `code`, field by field, same rules as `research/batch-6-edits.csv`). Lands in `us/data/us-water.v1.json` as `states`. The page shows it on a US card with no report link. |
 | `pipeline/` | The scripts that build everything (see below). Raw downloads go to `raw/`, which is not committed; download links in `pipeline/SOURCES.md`. |
 | `pipeline/out/summary.json` | Coverage numbers, counts by status and by province, the 25 largest places. The only file from `pipeline/out/` that is committed. |
 
@@ -63,14 +64,14 @@ research round; the checked result is copied into `data/`).
 
 1. Run `check_links.py`. It never edits the data. It reads both countries'
    checked tables (`data/places-checked.csv`, `data/provinces.csv`,
-   `us/data/systems-checked.csv`) and writes one report,
+   `us/data/systems-checked.csv`, `us/data/states.csv`) and writes one report,
    `pipeline/out/link-report.csv` (url, HTTP code, final address, ok /
    redirected-elsewhere / blocked-checker / failed, which rows use it) and
    prints both counts, overall and by country (also in
    `pipeline/out/link-summary.json`). The GitHub workflow
    `.github/workflows/check-links.yml` runs it monthly as is. US fixes go in
-   `us/research/edits.csv` (or a new batch file); rerun
-   `us/pipeline/05_assemble.py`. `blocked-checker` is HTTP 403 (the site refuses
+   `us/research/edits.csv` (or a new batch file), state page fixes in
+   `us/research/states-edits.csv`; rerun `us/pipeline/05_assemble.py`. `blocked-checker` is HTTP 403 (the site refuses
    automated visits). It exits 1 only on a real failure (404, 410, 5xx after
    the retry, DNS, timeout, connection error).
 2. Open every failed, blocked or redirected link in a browser. A page that

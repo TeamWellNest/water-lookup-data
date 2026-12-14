@@ -4,6 +4,7 @@ tables and reports which still answer. It never edits the data.
 Reads:  data/places-checked.csv     (Canada: report_url, lead_url)
         data/provinces.csv          (Canada: page_url, finder_url)
         us/data/systems-checked.csv (United States: report_url), when present
+        us/data/states.csv          (United States: each state's page_url, finder_url), when present
 One combined report: a URL used by both countries is checked once.
 Writes: pipeline/out/link-report.csv
         columns: url, http_code, final_url, result, used_by
@@ -26,6 +27,7 @@ import csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 US_CHECKED = "us/data/systems-checked.csv"
+US_STATES = "us/data/states.csv"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
@@ -107,6 +109,16 @@ def main():
                     country[u] = "CA+US" if country.get(u) == "CA" else "US"
     else:
         print(f"note: {US_CHECKED} not found, Canada only")
+    if os.path.exists(US_STATES):
+        with open(US_STATES, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                for k in ("page_url", "finder_url"):
+                    u = (r.get(k) or "").strip()
+                    if u:
+                        used.setdefault(u, []).append(f"US state {r['code']} ({k})")
+                        country[u] = "CA+US" if country.get(u) == "CA" else "US"
+    else:
+        print(f"note: {US_STATES} not found, no United States state pages")
     urls = sorted(used)
     print(f"checking {len(urls)} distinct URLs, 4 at a time ...", flush=True)
     with ThreadPoolExecutor(max_workers=4) as ex:

@@ -14,10 +14,20 @@ Reads:  us/data/systems.csv              (from 02; its row order IS the system i
                                          only the columns being overridden (report_url, report_status,
                                          note, checked, name). An empty cell changes nothing; the
                                          word (empty) clears the field.
+        us/research/states.csv           the state table (50 states, DC, PR, GU, VI, AS, MP): each one's
+                                         drinking water agency, its drinking water page and its look-up
+                                         tool. Columns: code,name,agency,page_url,page_status,finder_url,
+                                         finder_status,note,checked
+        us/research/states-rechecks.csv  (optional) later rows, same columns; a row REPLACES the
+                                         states.csv row for the same code
+        us/research/states-edits.csv     (optional) HAND CORRECTIONS to the state table, applied last,
+                                         field by field: code plus only the columns being overridden;
+                                         same rules as edits.csv
 Writes: us/data/us-water.v1.json         compact arrays (layout in meta.layout); when it would pass
                                          3 MB the ZIP table moves to us/data/zip/N.json (one file per
                                          first digit) and meta.zip_split says so
         us/data/systems-checked.csv      every hand-checked row after edits
+        us/data/states.csv               the checked state table after rechecks and edits (committed)
         us/research/top-systems.csv      all systems ranked by population (for the research agents)
         us/research/batch-01-input.csv ... batch-12-input.csv   the first 600, 50 rows each
         raw/us/work/summary.json         counts, refused rows, non-https links
@@ -29,9 +39,16 @@ the same pwsid (batch-95-withdrawn.csv uses this); every URL must start with
 https:// (any other link is listed in the summary and left out of the data file); a status other
 than none_found with no link becomes none_found.
 
+State table rules: code must be a known state or territory code; page_status and finder_status are
+ok / could_not_read / empty (empty = none, and then the URL must be empty too); checked must be
+YYYY-MM-DD; note is 120 characters at most. A row failing any of these is refused (listed in the
+summary). A URL that is not https:// or that ends in .pdf is left out of the data with its status
+(listed in the summary); the rest of the row stays. The page links a URL only when its status is ok
+or could_not_read.
+
 Run (from WaterLookupData/):  ../RiskMapData/.venv/bin/python -I us/pipeline/05_assemble.py
 """
-import csv, datetime, glob, json, os, re
+import csv, datetime, glob, json, os, re, urllib.parse
 
 SYSTEMS = "us/data/systems.csv"
 ZIPS = "raw/us/work/zip_systems.json"
@@ -40,6 +57,16 @@ OUT = "us/data/us-water.v1.json"
 COLS = ["pwsid", "name", "state", "population", "report_url", "report_status", "note", "checked"]
 EDITABLE = {"name", "report_url", "report_status", "note", "checked"}
 EDITS = "us/research/edits.csv"
+SCOLS = ["code", "name", "agency", "page_url", "page_status", "finder_url", "finder_status", "note", "checked"]
+SEDITABLE = set(SCOLS[1:])
+STATE_FILES = ("us/research/states.csv", "us/research/states-rechecks.csv")
+SEDITS = "us/research/states-edits.csv"
+STATE_CODES = ["AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "DC", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS",
+               "KY", "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC",
+               "ND", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY",
+               "PR", "GU", "VI", "AS", "MP"]
+LINK_STATUS = {"ok", "could_not_read"}
+NOTE_MAX = 120
 STATUS = {"ok", "could_not_read", "none_found"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 LIMIT = 3_000_000
@@ -103,6 +130,91 @@ def apply_edits(path, table, log):
     return n
 
 
+def read_state_file(path):
+    try:
+        text = open(path, encoding="utf-8-sig", newline="").read()
+    except OSError as e:
+        yield None, f"unreadable: {e}"; return
+    rd = csv.reader(text.splitlines())
+    hdr = [clean(h) for h in (next(rd, None) or [])]
+    if hdr != SCOLS:
+        yield None, f"header does not match: {hdr}"; return
+    for rec in rd:
+        if not any(x.strip() for x in rec):
+            continue
+        if len(rec) != len(SCOLS):
+            yield None, f"{len(rec)} fields, expected {len(SCOLS)}: {','.join(rec)[:80]}"; continue
+        yield {k: clean(v) for k, v in zip(SCOLS, rec)}, None
+
+
+def build_states(log):
+    """The state table: states.csv, then states-rechecks.csv (a row replaces the row for the same code), then
+    states-edits.csv field by field. Returns (rows for states.csv, table for the JSON, refused, links left out)."""
+    by_code, refused, left_out = {}, [], []
+    for path in STATE_FILES:
+        if not os.path.exists(path):
+            if path == STATE_FILES[0]:
+                refused.append({"file": path, "why": "missing"})
+            continue
+        for row, why in read_state_file(path):
+            if row is None:
+                refused.append({"file": os.path.basename(path), "why": why}); continue
+            row["code"] = row["code"].upper()
+            by_code[row["code"]] = row
+    if os.path.exists(SEDITS):
+        with open(SEDITS, encoding="utf-8-sig", newline="") as f:
+            rd = csv.DictReader(f)
+            cols = [clean(c) for c in (rd.fieldnames or [])]
+            bad = [c for c in cols[1:] if c not in SEDITABLE]
+            if not cols or cols[0] != "code" or bad:
+                log.append(f"states-edits.csv refused, header {cols} (allowed: code + {sorted(SEDITABLE)})")
+            else:
+                for rec in rd:
+                    rec = {clean(k): v for k, v in rec.items() if k}
+                    code = clean(rec.get("code", "")).upper()
+                    if not code:
+                        continue
+                    if code not in by_code:
+                        log.append(f"states-edits.csv: {code} has no row in states.csv"); continue
+                    for c in cols[1:]:
+                        v = rec.get(c)
+                        if v is None or not v.strip():
+                            continue
+                        by_code[code][c] = "" if v.strip() == "(empty)" else clean(v)
+                    log.append(f"states-edits.csv: {code} edited")
+    rows, table = [], {}
+    for code in sorted(by_code, key=lambda c: STATE_CODES.index(c) if c in STATE_CODES else 999):
+        row = by_code[code]
+        why = []
+        if code not in STATE_CODES:
+            why.append("unknown code")
+        if not row["name"] or not row["agency"]:
+            why.append("name or agency empty")
+        if not DATE_RE.match(row["checked"]):
+            why.append(f"checked date {row['checked']!r}")
+        if len(row["note"]) > NOTE_MAX:
+            why.append(f"note is {len(row['note'])} characters (at most {NOTE_MAX})")
+        for u, st in (("page_url", "page_status"), ("finder_url", "finder_status")):
+            if row[st] and row[st] not in LINK_STATUS:
+                why.append(f"{st} {row[st]!r}")
+            elif row[u] and not row[st]:
+                why.append(f"{u} given with no {st}")
+            elif row[st] and not row[u]:
+                why.append(f"{st} {row[st]!r} with no {u}")
+        if why:
+            refused.append({"file": "states", "why": f"{code}: " + "; ".join(why)}); continue
+        out = dict(row)
+        for u, st in (("page_url", "page_status"), ("finder_url", "finder_status")):
+            v = out[u]
+            if v and (not v.startswith("https://") or urllib.parse.urlsplit(v).path.lower().endswith(".pdf")):
+                left_out.append({"code": code, "field": u, "url": v})
+                out[u], out[st] = "", ""
+        rows.append(out)
+        table[code] = [out["name"], out["agency"], out["page_url"], out["page_status"],
+                       out["finder_url"], out["finder_status"], out["note"], out["checked"]]
+    return rows, table, refused, left_out
+
+
 def main():
     today = datetime.date.today().isoformat()
     systems = list(csv.DictReader(open(SYSTEMS, encoding="utf-8")))
@@ -158,6 +270,14 @@ def main():
     with open("us/data/systems-checked.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows)
 
+    # ---------- states ----------
+    state_log = []
+    state_rows, states, state_refused, state_left_out = build_states(state_log)
+    with open("us/data/states.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=SCOLS); w.writeheader(); w.writerows(state_rows)
+    sys_states = {s["state"] for s in systems}
+    states_missing = sorted(sys_states - set(states))
+
     # ---------- reports (unique) and systems ----------
     rep_keys, reports = {}, []
     sys_rows = []
@@ -201,6 +321,10 @@ def main():
         "layout": {"systems": ["pwsid", "name", "state", "population_served", "boundary_index (meta.boundary) or -1",
                                "report_index or -1"],
                    "reports": ["report_url (https only, or empty)", "report_status", "note", "checked"],
+                   "states": "state or territory code (the systems' state field) -> [name, agency, page_url (https only, "
+                             "or empty), page_status (ok / could_not_read / empty), finder_url (https only, or empty), "
+                             "finder_status (ok / could_not_read / empty), note (public, 120 characters at most, or empty), "
+                             "checked]; link a URL only when its status is ok or could_not_read",
                    "zip": "ZIP code -> flat list [system index, percent of the ZIP code's area, system index, percent, ...], "
                           "largest share first, at most 8 systems"},
         "boundary": BOUNDARY,
@@ -210,10 +334,15 @@ def main():
                    "zip_codes": len(zip_rows), "checked_systems": len(rows),
                    "with_report_link": len(linked),
                    "people_served_with_report_link": linked_people,
-                   "people_served_with_report_link_percent": round(100 * linked_people / people, 1) if people else 0.0},
+                   "people_served_with_report_link_percent": round(100 * linked_people / people, 1) if people else 0.0,
+                   "states": len(states),
+                   "states_with_page": sum(1 for v in states.values() if v[2] and v[3] in LINK_STATUS),
+                   "states_with_finder": sum(1 for v in states.values() if v[4] and v[5] in LINK_STATUS),
+                   "states_page_could_not_read": sum(1 for v in states.values() if v[2] and v[3] == "could_not_read"),
+                   "states_finder_could_not_read": sum(1 for v in states.values() if v[4] and v[5] == "could_not_read")},
         "credits": CREDITS,
     }
-    data = {"meta": meta, "reports": reports, "systems": sys_rows, "zip": zip_rows}
+    data = {"meta": meta, "reports": reports, "systems": sys_rows, "states": states, "zip": zip_rows}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     split = False
     if len(blob.encode()) <= LIMIT and glob.glob("us/data/zip/*.json"):
@@ -255,7 +384,9 @@ def main():
     summary = {"built": today, "batch_files": per_file, "checked_rows": len(rows), "refused_rows": refused,
                "replaced_by_later_file": dupes, "not_researched_skipped": skipped, "edits_applied": edited,
                "edit_problems": edit_log, "non_https_urls_left_out": non_https, "zip_entries_unknown_pwsid": missing,
-               "us_water_bytes": size, "zip_split": split, "zip_file_bytes": zsizes, "counts": meta["counts"]}
+               "us_water_bytes": size, "states_loaded": sorted(states), "state_rows_refused": state_refused,
+               "state_links_left_out": state_left_out, "state_edit_log": state_log,
+               "system_states_with_no_state_row": states_missing, "zip_split": split, "zip_file_bytes": zsizes, "counts": meta["counts"]}
     json.dump(summary, open("raw/us/work/summary.json", "w"), indent=1)
     print(f"systems: {len(sys_rows):,} | people served (sum): {people:,} | modeled boundaries: {modeled:,} ({meta['counts']['modeled_percent']}%)")
     print(f"with a report link: {len(linked):,} systems, serving {linked_people:,} ({meta['counts']['people_served_with_report_link_percent']}% of the EPA sum)")
@@ -263,6 +394,10 @@ def main():
     print(f"batch files: {per_file} | checked rows: {len(rows)} | refused: {len(refused)} | edits: {edited} {edit_log} | non-https: {len(non_https)}")
     print(f"us-water.v1.json {size / 1e6:.2f} MB" + (f" | ZIP table split by first digit: {sum(zsizes.values()) / 1e6:.2f} MB in {len(zsizes)} files "
           f"(largest {max(zsizes.values()) / 1e3:.0f} KB)" if split else " | ZIP table inside (one file)"))
+    c = meta["counts"]
+    print(f"states: {c['states']} loaded ({c['states_with_page']} with a page, {c['states_with_finder']} with a look-up tool; "
+          f"could_not_read: {c['states_page_could_not_read']} pages, {c['states_finder_could_not_read']} tools) | refused: {state_refused} "
+          f"| links left out: {state_left_out} | edits: {state_log} | system states with no row: {states_missing}")
     print(f"research: top-systems.csv ({len(systems):,} rows), {nb} batch input files of {BATCH}")
 
 

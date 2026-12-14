@@ -18,6 +18,40 @@ Built Dec 9, 2026. Downloads live in `../raw/us/` (not committed).
 - **Report links:** none yet. They come from hand-checked research files
   (`research/batch-*.csv`); EPA publishes no report web address for any system.
 
+## State drinking water pages (Dec 14, 2026)
+
+- **What it is:** one row for each of the 50 states, DC, Puerto Rico, Guam,
+  the US Virgin Islands, American Samoa and the Northern Mariana Islands (56
+  rows): the agency that oversees drinking water there, its drinking water
+  page, its look-up tool for water systems when it has one, one public note
+  (120 characters at most), and the date checked. DC and Wyoming name US EPA
+  regions as the agency: EPA runs those two programs. The page shows the row
+  on every US card with no report link.
+- **Where it comes from:** hand research on Dec 14, 2026, each page opened on
+  the agency's own site: `research/states.csv` (first pass) and
+  `research/states-rechecks.csv` (27 browser rechecks; a recheck row replaces
+  the first-pass row for the same code). Statuses: `ok` (opened and read),
+  `could_not_read` (the right address, but it refuses automated visits; the
+  page says it may still open for the reader), empty with an empty URL
+  (none). On Dec 14, 2026: 56 pages (5 `could_not_read`), 35 look-up tools (7
+  `could_not_read`).
+- **Built by:** `pipeline/05_assemble.py` into `data/states.csv` (the checked
+  table, committed) and the `states` table in `data/us-water.v1.json`
+  (layout in `meta.layout.states`, counts in `meta.counts`). Rows are
+  refused for an unknown code, a status word other than `ok` /
+  `could_not_read` / empty, a status with no URL or a URL with no status, a
+  bad date, or a note over 120 characters; a URL that is not https or ends in
+  `.pdf` is left out. Both are listed in `raw/us/work/summary.json` and
+  printed.
+- **How to correct a row:** never edit `states.csv` or
+  `states-rechecks.csv` by hand after the fact. Add the fix to
+  `research/states-edits.csv`: a `code` column plus only the columns being
+  changed (`name`, `agency`, `page_url`, `page_status`, `finder_url`,
+  `finder_status`, `note`, `checked`), applied last, field by field; an empty
+  cell changes nothing and the word `(empty)` clears the field. Put today's
+  date in `checked`. Then rerun `pipeline/05_assemble.py`. The monthly
+  `../pipeline/check_links.py` opens every state page and tool too.
+
 ## Exact URLs used
 
 | File | URL |
@@ -96,4 +130,5 @@ From `WaterLookupData/`, with `../RiskMapData/.venv/bin/python -I`:
    and `04_map.py`.
 2. `us/pipeline/02_systems.py`, `03_zip_systems.py` (about 35 s),
    `04_map.py` (about 30 s), `05_assemble.py`.
-3. Never hand-edit `us/data/`; corrections go in `us/research/edits.csv`.
+3. Never hand-edit `us/data/`; corrections go in `us/research/edits.csv`
+   (state rows: `us/research/states-edits.csv`).
